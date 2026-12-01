@@ -61,6 +61,7 @@ const STACK: { name: string; logo: LogoName; kind: string }[] = [
   { name: "Pinia", logo: "pinia", kind: "State" },
   { name: "Strapi", logo: "strapi", kind: "CMS" },
   { name: "Vercel", logo: "vercel", kind: "Hosting" },
+  { name: "Cloudflare", logo: "cloudflare", kind: "Edge" },
   { name: "WebGL", logo: "webgl", kind: "Graphics" },
 ];
 
@@ -74,6 +75,12 @@ const PROCESS = [
 const EXPERIENCE = [
   {
     years: "2023—Now",
+    role: "Lead Developer",
+    org: "Thrive Africa · Remote",
+    desc: "The only technical lead, designing, building and maintaining the web platform for African graduates. Now building an immersive learning platform for students.",
+  },
+  {
+    years: "2023—2026",
     role: "Web Developer",
     org: "Vue School",
     desc: "Internal tools and applications across the Vue/Nuxt stack, including affiliate and marketing tooling and course-supporting apps.",
@@ -537,7 +544,7 @@ function Hero({ reduce, loaded }: { reduce: boolean; loaded: boolean }) {
           </ul>
           <div className="order-1 md:order-2 md:col-span-2 md:px-5">
             <p className="max-w-lg text-[17px] leading-snug md:text-lg">
-              I build products people actually use. Full-stack developer at Vue School and the builder behind{" "}
+              I build products people actually use. Lead developer at Thrive Africa and the builder behind{" "}
               <a href="https://clientra.tech/" target="_blank" rel="noopener noreferrer" className="underline decoration-accent decoration-2 underline-offset-4">
                 Clientra
               </a>
@@ -652,7 +659,8 @@ function About({ reduce }: { reduce: boolean }) {
         </Reveal>
         <Reveal reduce={reduce} delay={0.06} className="flex flex-col justify-between gap-10 py-8 md:px-5">
           <p className="text-[15px] leading-relaxed text-muted">
-            At Vue School I build the internal tools and apps used across the product. Outside it I run Clientra, a
+            At Thrive Africa I lead development on the web platform for African graduates and a new immersive learning
+            platform for students. Outside it I run Clientra, a
             small studio where I design, build and run my own products and custom systems for clients.
           </p>
           <p className="text-[15px] leading-relaxed text-muted">
