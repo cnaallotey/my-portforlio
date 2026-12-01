@@ -1,5 +1,5 @@
 export type Project = {
-  slug: "clientra" | "formdrop" | "leados" | "notiworld" | "dummypet" | "xome" | "ringline" | "vloid" | "mailnest" | "docubase" | "autoformfiller" | "glimmerui" | "dsskincarehub" | "caringhands";
+  slug: "clientra" | "formdrop" | "leados" | "notiworld" | "dummypet" | "xome" | "ringline" | "vloid" | "mailnest" | "docubase" | "autoformfiller" | "glimmerui" | "dsskincarehub" | "caringhands" | "pawhaven";
   title: string;
   kind: string;
   blurb: string;
@@ -163,5 +163,16 @@ export const PROJECTS: Project[] = [
     domain: "caringhandshomenursing.org",
     href: "https://caringhandshomenursing.org/",
     image: "/projects/caringhands.png",
+  },
+  {
+    slug: "pawhaven",
+    title: "PawHaven",
+    kind: "Landing page concept",
+    blurb:
+      "Modern vet care, in motion. A highly animated landing page for a fictional clinic with five locations in Germany, in German and English, kept smooth by animating only transform and opacity.",
+    tags: ["Concept", "Motion", "German & English"],
+    domain: "pawhaven-amber.vercel.app",
+    href: "https://pawhaven-amber.vercel.app/en/",
+    image: "/projects/pawhaven.png",
   },
 ];

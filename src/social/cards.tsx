@@ -207,6 +207,15 @@ function OgCard({ portrait }: { portrait: string }) {
   );
 }
 
+// Product names for the X header (Clientra is the studio, not a product),
+// split into even rows of at most five
+const XHEADER_ROWS = (() => {
+  const titles = PROJECTS.slice(1).map((p) => p.title);
+  const rows = Math.ceil(titles.length / 5);
+  const per = Math.ceil(titles.length / rows);
+  return Array.from({ length: rows }, (_, i) => titles.slice(i * per, (i + 1) * per)).filter((r) => r.length);
+})();
+
 // Profile photos cover the lower-left of both banners, so that corner
 // only ever holds the portrait fade and grid lines.
 function XHeader({ portrait }: { portrait: string }) {
@@ -220,17 +229,14 @@ function XHeader({ portrait }: { portrait: string }) {
       <Wordmark left={392} top={88} size={262} />
       <Scribble left={900} top={316} size={50} text="less talk, more shipping." />
       <ActionBar left={400} top={414} width={350} height={50} label="Start a project" />
-      {/* Two right-aligned rows so the list never runs into the action bar */}
-      <div style={{ position: "absolute", right: L.margin, top: 418, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 8 }}>
-        {[0, 1].map((row) => {
-          const titles = PROJECTS.slice(1).map((p) => p.title);
-          const half = Math.ceil(titles.length / 2);
-          return (
-            <span key={row} style={mono(12)}>
-              {(row === 0 ? titles.slice(0, half) : titles.slice(half)).join(" · ")}
-            </span>
-          );
-        })}
+      {/* Right-aligned rows of at most five names, bottom-aligned with the
+          action bar, so the list never runs into it */}
+      <div style={{ position: "absolute", right: L.margin, bottom: L.height - 464, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 8 }}>
+        {XHEADER_ROWS.map((row) => (
+          <span key={row[0]} style={mono(12)}>
+            {row.join(" · ")}
+          </span>
+        ))}
       </div>
     </Canvas>
   );

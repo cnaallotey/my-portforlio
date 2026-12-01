@@ -570,7 +570,7 @@ function Hero({ reduce, loaded }: { reduce: boolean; loaded: boolean }) {
         {/* Product strip */}
         <motion.ul {...fade(0.65)} className="flex flex-wrap justify-center border-t border-line">
           {PROJECTS.map((p) => (
-            <li key={p.slug} className="w-1/3 md:w-1/4 xl:w-1/7">
+            <li key={p.slug} className="w-1/3 md:w-1/4 xl:w-1/5 2xl:w-1/8">
               <a
                 href={p.href}
                 target="_blank"
@@ -755,8 +755,9 @@ function Work({ reduce }: { reduce: boolean }) {
         <div className="py-24 md:pr-6 md:py-36">
           <div className="md:sticky md:top-24">
             <Label n="02">Selected work</Label>
-            {/* The narrow tablet column would clip "products." at the usual size */}
-            <h2 className={`mt-8 ${H2} md:max-lg:text-[4.6vw]`}>
+            {/* The narrow column would clip "products." at the usual size: shrink it
+                on tablets and stop it growing past the column on wide screens */}
+            <h2 className={`mt-8 ${H2} md:max-lg:text-[4.6vw] lg:text-[length:min(5.2vw,4.8rem)]`}>
               <MaskLines reduce={reduce} lines={[numberWord(PROJECTS.length), "products.", <span key="c" className="text-accent">All live.</span>]} />
             </h2>
             <p className="mt-6 max-w-xs text-[15px] leading-relaxed text-muted">

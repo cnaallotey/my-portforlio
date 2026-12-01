@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   // Share images come from app/opengraph-image.tsx and app/twitter-image.tsx
   openGraph: {
     title: "Charles Nii Adotey Allotey — Full-Stack Developer",
-    description: "I build products people actually use. Lead developer at Thrive Africa and the builder behind Clientra and a few open-source tools: fourteen products, all live.",
+    description: "I build products people actually use. Lead developer at Thrive Africa and the builder behind Clientra and a few open-source tools: fifteen products, all live.",
     url: SITE_URL,
     siteName: "Charles Allotey Portfolio",
     locale: "en_US",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Charles Nii Adotey Allotey — Full-Stack Developer",
-    description: "I build products people actually use. Lead developer at Thrive Africa and the builder behind Clientra and a few open-source tools: fourteen products, all live.",
+    description: "I build products people actually use. Lead developer at Thrive Africa and the builder behind Clientra and a few open-source tools: fifteen products, all live.",
     creator: "@adotey_",
   },
 };
