@@ -1,5 +1,5 @@
 export type Project = {
-  slug: "clientra" | "formdrop" | "leados" | "notiworld" | "dummypet" | "xome" | "ringline" | "vloid" | "mailnest" | "docubase" | "autoformfiller" | "glimmerui" | "dsskincarehub" | "caringhands" | "pawhaven";
+  slug: "clientra" | "formdrop" | "leados" | "notiworld" | "dummypet" | "xome" | "ringline" | "vloid" | "voxium" | "mailnest" | "docubase" | "autoformfiller" | "glimmerui" | "dsskincarehub" | "caringhands" | "pawhaven";
   title: string;
   kind: string;
   blurb: string;
@@ -97,6 +97,17 @@ export const PROJECTS: Project[] = [
     domain: "vloid.clientra.tech",
     href: "https://vloid.clientra.tech/",
     image: "/projects/vloid-v2.png",
+  },
+  {
+    slug: "voxium",
+    title: "Voxium",
+    kind: "Architecture guardrails",
+    blurb:
+      "Agents write the code. Your architecture stays. Define it once and Voxium hands it to Claude Code, Cursor and Codex through AGENTS.md and an MCP server, checks every pull request against it and makes changing the rules an approved act.",
+    tags: ["Coding agents", "MCP server", "PR checks"],
+    domain: "voxium.clientra.tech",
+    href: "https://voxium.clientra.tech/",
+    image: "/projects/voxium.png",
   },
   {
     slug: "mailnest",

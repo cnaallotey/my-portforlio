@@ -570,7 +570,7 @@ function Hero({ reduce, loaded }: { reduce: boolean; loaded: boolean }) {
         {/* Product strip */}
         <motion.ul {...fade(0.65)} className="flex flex-wrap justify-center border-t border-line">
           {PROJECTS.map((p) => (
-            <li key={p.slug} className="w-1/3 md:w-1/4 xl:w-1/5 2xl:w-1/8">
+            <li key={p.slug} className="w-1/2 sm:w-1/4 2xl:w-1/8">
               <a
                 href={p.href}
                 target="_blank"
